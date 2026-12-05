@@ -1,7 +1,7 @@
 # Car Parking Multiplayer 2 — Quick Start Guide
 
 *Your 5-minute guide to downloading, installing, and mastering CPM2 MOD APK.*
-cpm2modapk.com
+[cpm2modapk.com](https://cpm2modapk.com)
 
 ## 1. What is CPM2 MOD APK?
 
@@ -9,7 +9,7 @@ Car Parking Multiplayer 2 MOD APK is a modified version of the popular open-worl
 
 ## 2. Quick facts
 
-- Latest version: v1.3.2.3 (2026)
+- Latest version: v1.3.5.1 (2026)
 - Download size: around 3 GB — free up space first
 - Requires Android 11 or higher
 - MOD features: unlimited money and coins, 170+ cars unlocked, free customization
@@ -17,15 +17,15 @@ Car Parking Multiplayer 2 MOD APK is a modified version of the popular open-worl
 
 ## 3. Download and install on Android — 5 steps
 
-1. Open cpm2modapk.com in your phone browser and tap the Download button.
+1. Open [cpm2modapk.com](https://cpm2modapk.com) in your phone browser and tap the Download button.
 2. Wait for the APK file to finish downloading (use Wi-Fi — the file is large).
 3. Go to Settings, then Security, and allow "Install unknown apps" for your browser.
 4. Open the downloaded file and tap Install.
 5. Launch the game. Unlimited money and all cars are ready from your first drive.
 
 More guides:
-- Play on PC: https://cpm2modapk.com/car-parking-multiplayer-2-mod-apk-for-pc/
-- iPhone and iPad: https://cpm2modapk.com/car-parking-multiplayer-2-mod-for-ios/
+- [Play on PC](https://cpm2modapk.com/car-parking-multiplayer-2-mod-apk-for-pc/)
+- [iPhone and iPad](https://cpm2modapk.com/car-parking-multiplayer-2-mod-for-ios/)
 
 ## 4. Game modes at a glance
 
@@ -48,10 +48,10 @@ More guides:
 
 ## 6. Useful links
 
-- Latest version download: https://cpm2modapk.com/
-- Older versions: https://cpm2modapk.com/car-parking-multiplayer-2-mod-apk-old-version/
-- Play on PC: https://cpm2modapk.com/car-parking-multiplayer-2-mod-apk-for-pc/
-- iOS install guide: https://cpm2modapk.com/car-parking-multiplayer-2-mod-for-ios/
+- [Latest version download](https://cpm2modapk.com/)
+- [Older versions](https://cpm2modapk.com/car-parking-multiplayer-2-mod-apk-old-version/)
+- [Play on PC](https://cpm2modapk.com/car-parking-multiplayer-2-mod-apk-for-pc/)
+- [iOS install guide](https://cpm2modapk.com/car-parking-multiplayer-2-mod-for-ios/)
 
 ## 7. Quick FAQ
 
@@ -65,7 +65,8 @@ Using modified files on official servers always carries some risk. Many players 
 Uninstall any existing version of the game first, then install the downloaded file again.
 
 **Which version should I download?**
-v1.3.2.3 is the latest. If you need an older build, you will find every release on the old versions page.
+v1.3.5.1 is the latest. If you need an older build, you will find every release on the old versions page.
 
 ---
-*Made for players — cpm2modapk.com (2026)*
+
+*Made for players — [cpm2modapk.com](https://cpm2modapk.com) (2026)*
