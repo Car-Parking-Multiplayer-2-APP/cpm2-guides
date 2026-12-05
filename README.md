@@ -68,5 +68,4 @@ Uninstall any existing version of the game first, then install the downloaded fi
 v1.3.5.1 is the latest. If you need an older build, you will find every release on the old versions page.
 
 ---
-
 *Made for players — [cpm2modapk.com](https://cpm2modapk.com) (2026)*
